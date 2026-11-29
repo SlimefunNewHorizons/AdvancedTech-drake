@@ -1,6 +1,13 @@
 # Advanced Tech
 ![AdvancedTech](images/logo.gif)  
 
+> ### 🏰 Join the Official DrakesCraft Community!
+> 
+> * 🎮 **Server IP**: `mc.drakescraft.cl` *(Java 1.21.11 & Bedrock Port 25565 / 19132)*
+> * 💬 **Official Discord**: [discord.gg/drakescraft](https://discord.gg/rv3vtXZTk7) — *Check out `#general-english`!*
+> * 🌐 **Website & Guides**: [web.drakescraft.cl](https://web.drakescraft.cl) — 🛒 **Store**: [web.drakescraft.cl/store](https://web.drakescraft.cl/store.html)
+> 
+
 Introducing AdvancedTech, an immersive add-on for the popular Minecraft plugin Slimefun. This Addon Brings Exciting New Things Like Handheld Diggers, and, New Solar Panels!
 
 This Addon Revolves Around the Concept of a Command Hub, Where, You Will get Only 6 Positions to Place and Power Your Different Components (Basically Means You can have only 5 Different Machines (One will be taken by the Engine.))
