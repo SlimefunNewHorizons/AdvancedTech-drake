@@ -1,5 +1,9 @@
-# SlimefunNewHorizons: Dependabot Configuration
-# Version updates are disabled to prevent uncoordinated library bumps across 200+ addons.
-# Security alerts and vulnerability monitoring remain active via GitHub Security Advisories.
+# Version updates are off to prevent uncoordinated library bumps across the addons.
+# Security alerts and monitoring stay active through GitHub Security Advisories.
 version: 2
-updates: []
+updates:
+  - package-ecosystem: maven
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 0
